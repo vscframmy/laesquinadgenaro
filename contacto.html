@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto — La Esquina D' Genaro</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" href="imagenes/favicon.png" type="image/x-icon">
+  <meta name="description" content="La Esquina D' Genaro — tostadas, sándwiches y jugos naturales.">
+</head>
+<body>
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="acerca.html">Acerca</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="container" style="padding-top:110px">
+    <h1 class="section-title">Contáctanos</h1>
+
+    <div class="form-wrapper" aria-live="polite">
+      <form id="contactForm" method="post" action="mailto:tuemail@ejemplo.com">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <section style="margin-top:18px">
+      <h2 class="section-title">O visítanos</h2>
+      <p>Residencial El Diana, La Ciénega — <strong>Tel:</strong> <a href="tel:+18299869195">829-986-9195</a></p>
+      <!-- Si quieres, pega aquí un iframe de Google Maps -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 La Esquina D' Genaro.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
